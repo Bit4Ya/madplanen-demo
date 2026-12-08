@@ -1,0 +1,830 @@
+{
+ "id": "2026-50",
+ "titel": "Madplan uge 50",
+ "kort": "Uge 50",
+ "periode": "Tirsdag 8. til mandag 14. december 2026",
+ "start": "2026-12-08",
+ "lede": "Syv aftensmåltider til fem voksne. Alle hovedvarer er på tilbud i Danmark eller i Handewitt, og det billigste tilbud pr. kg er valgt. Ingen svinekød og kun én fiskeret.",
+ "indkob_note": "365discount har tilbud til og med onsdag 9. december, så tag Tinglev først. De tyske butikker har lukket om søndagen.",
+ "kilder": [
+  "SuperBrugsen uge 49, 4. til 10. december, og 365discount uge 49, 3. til 9. december",
+  "Netto uge 50, 5. til 11. december. REMA 1000 og Lidl uge 50, 6. til 12. december",
+  "Lidl Aktionsprospekt, Netto Marken-Discount filialtilbud og EDEKA Jürgensen ugetilbud i Handewitt, alle 7. til 12. december"
+ ],
+ "note": "Tyske priser er omregnet med 1 EUR = 7,46 kr. og afrundet. Lidls tyske priser er aflæst fra billeder i tilbudsavisen, så tjek dem ved hylden. Hos Edeka er Tafelspitz løsvægt ved køddisken. Næringsværdierne er omtrentlige tabelværdier pr. 100 g rå vare. Frys kalkun, hakket kylling og hakket oksekød ned, hvis de ikke bruges inden for to dage, og tø dem op i køleskabet dagen før.",
+ "K": 7.46,
+ "S": {
+  "lidlde": {
+   "n": "Lidl",
+   "a": "Wiesharder Straße 2, 24983 Handewitt",
+   "g": "tilbud mandag 7. til lørdag 12. dec.",
+   "de": 1
+  },
+  "nettode": {
+   "n": "Netto Marken-Discount",
+   "a": "Raiffeisenstr. 12, 24983 Handewitt",
+   "g": "tilbud mandag 7. til lørdag 12. dec.",
+   "de": 1
+  },
+  "edeka": {
+   "n": "EDEKA Jürgensen",
+   "a": "Wiesharder Markt 3, 24983 Handewitt",
+   "g": "tilbud mandag 7. til lørdag 12. dec.",
+   "de": 1
+  },
+  "superb": {
+   "n": "SuperBrugsen",
+   "a": "Centerpladsen 5, 6360 Tinglev",
+   "g": "tilbud til og med torsdag 10. dec."
+  },
+  "dk365": {
+   "n": "365discount",
+   "a": "Centerpladsen 11, 6360 Tinglev",
+   "g": "tilbud til og med onsdag 9. dec."
+  },
+  "nettodk": {
+   "n": "Netto",
+   "a": "Nørregade 43, 6330 Padborg",
+   "g": "tilbud til og med fredag 11. dec."
+  },
+  "rema": {
+   "n": "REMA 1000",
+   "a": "Harkærvej 3, 6340 Kruså",
+   "g": "tilbud til og med lørdag 12. dec."
+  },
+  "lidldk": {
+   "n": "Lidl",
+   "a": "Langebro 44, 6200 Aabenraa",
+   "g": "tilbud til og med lørdag 12. dec."
+  }
+ },
+ "D": [
+  {
+   "d": "Tirsdag",
+   "k": "Tir",
+   "n": "Kylling i rød karry med broccoli og spinat",
+   "t": 25,
+   "kc": 570,
+   "p": 59,
+   "f": 17,
+   "c": 43,
+   "i": [
+    [
+     "1,2 kg kyllingelår uden skind og ben (3 bakker)",
+     "nettode",
+     [
+      2.99,
+      "pr. 400 g"
+     ]
+    ],
+    [
+     "600 g squash (2 stk)",
+     "lidldk",
+     [
+      5,
+      "pr. stk"
+     ]
+    ],
+    [
+     "500 g broccoli",
+     "lidlde",
+     [
+      1.11,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "450 g frossen spinat",
+     "edeka",
+     [
+      1.99,
+      "pr. pose"
+     ]
+    ],
+    [
+     "150 g løg",
+     "rema",
+     [
+      10,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "1 dl kokosmælk og 2 dl bouillon",
+     "edeka",
+     [
+      1.49,
+      "pr. 400 g kokosmælk"
+     ]
+    ],
+    [
+     "2 fed hvidløg",
+     "nettode",
+     [
+      1.29,
+      "pr. 150 g"
+     ]
+    ],
+    [
+     "50 g rød karrypasta"
+    ],
+    [
+     "200 g jasminris"
+    ]
+   ],
+   "s": [
+    "Sæt risene over.",
+    "Skær kyllingen i strimler og brun den i en tør slip-let-pande. Tag den op.",
+    "Svits løg, hvidløg og karrypasta. Tilsæt kokosmælk, bouillon, squash i tern og broccoli i små buketter, og lad det simre 8 minutter.",
+    "Vend kylling og optøet spinat i, og lad det simre 3 minutter mere."
+   ]
+  },
+  {
+   "d": "Onsdag",
+   "k": "Ons",
+   "n": "Kalkun i paprikasauce med kartofler, broccoli og gulerødder",
+   "t": 30,
+   "kc": 573,
+   "p": 59,
+   "f": 5,
+   "c": 70,
+   "i": [
+    [
+     "800 g kalkunstrimler naturel (2 bakker Puten Geschnetzeltes)",
+     "edeka",
+     [
+      3.99,
+      "pr. 400 g"
+     ]
+    ],
+    [
+     "1,4 kg kartofler",
+     "dk365",
+     [
+      10,
+      "pr. 2 kg"
+     ]
+    ],
+    [
+     "500 g broccoli",
+     "lidlde",
+     [
+      1.11,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "400 g gulerødder",
+     "edeka",
+     [
+      0.99,
+      "pr. kg"
+     ]
+    ],
+    [
+     "500 g peberfrugt",
+     "nettode",
+     [
+      1.89,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "150 g løg",
+     "rema",
+     [
+      10,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "3 dl mælk",
+     "edeka",
+     [
+      0.85,
+      "pr. liter"
+     ]
+    ],
+    [
+     "300 g skyr",
+     "superb",
+     [
+      20,
+      "pr. kg"
+     ]
+    ],
+    [
+     "20 g mel, 2 tsk olie og 2 spsk paprikapulver"
+    ]
+   ],
+   "s": [
+    "Kog kartoflerne i 20 minutter, og damp gulerødder og broccoli møre.",
+    "Brun kalkunen i olien i en stor pande, og tag den op.",
+    "Svits løg og peberfrugt i strimler i 5 minutter, drys mel og paprika over, og pisk mælken i.",
+    "Lad sovsen simre 3 minutter, vend kalkunen i, tag panden af varmen og rør skyr i."
+   ]
+  },
+  {
+   "d": "Torsdag",
+   "k": "Tor",
+   "n": "Oksestrimler i wok med broccoli, peberfrugt og champignon",
+   "t": 20,
+   "kc": 596,
+   "p": 61,
+   "f": 12,
+   "c": 56,
+   "i": [
+    [
+     "1 kg Tafelspitz (magert oksekød), bed om at få det skåret i strimler",
+     "edeka",
+     [
+      1.79,
+      "pr. 100 g"
+     ]
+    ],
+    [
+     "500 g peberfrugt",
+     "nettode",
+     [
+      1.89,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "400 g brune champignoner",
+     "nettode",
+     [
+      1.79,
+      "pr. 400 g"
+     ]
+    ],
+    [
+     "500 g broccoli",
+     "lidlde",
+     [
+      1.11,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "1 bundt forårsløg",
+     "edeka",
+     [
+      0.77,
+      "pr. bundt"
+     ]
+    ],
+    [
+     "3 fed hvidløg",
+     "nettode",
+     [
+      1.29,
+      "pr. 150 g"
+     ]
+    ],
+    [
+     "300 g ægnudler"
+    ],
+    [
+     "6 spsk sojasauce og 20 g frisk ingefær"
+    ],
+    [
+     "1 spsk rapsolie"
+    ]
+   ],
+   "s": [
+    "Kog nudlerne efter posen.",
+    "Brun kødet hurtigt i to omgange i en meget varm wok med olien. Tag det op.",
+    "Steg broccoli, peberfrugt, champignon, ingefær og hvidløg i 4 minutter.",
+    "Vend kød, nudler, forårsløg og sojasauce i, og varm igennem."
+   ]
+  },
+  {
+   "d": "Fredag",
+   "k": "Fre",
+   "n": "Kalkunfilet med ovnkartofler, rosenkål og tomater",
+   "t": 45,
+   "kc": 557,
+   "p": 56,
+   "f": 8,
+   "c": 62,
+   "i": [
+    [
+     "800 g kalkuninderfilet (Puten-Minifilet)",
+     "lidlde",
+     [
+      7.99,
+      "pr. 800 g"
+     ]
+    ],
+    [
+     "1,6 kg kartofler",
+     "dk365",
+     [
+      10,
+      "pr. 2 kg"
+     ]
+    ],
+    [
+     "500 g rosenkål",
+     "edeka",
+     [
+      1.19,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "500 g tomater på stilk",
+     "nettode",
+     [
+      2.22,
+      "pr. kg"
+     ]
+    ],
+    [
+     "300 g skyr",
+     "superb",
+     [
+      20,
+      "pr. kg"
+     ]
+    ],
+    [
+     "Citron",
+     "lidlde",
+     [
+      1.49,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "2 spsk olivenolie"
+    ]
+   ],
+   "s": [
+    "Skær kartoflerne i både, vend dem i halvdelen af olien og bag dem 35 minutter ved 220 grader.",
+    "Læg halverede rosenkål på pladen de sidste 20 minutter og tomaterne de sidste 10.",
+    "Steg kalkunen 3 til 4 minutter på hver side.",
+    "Rør skyr med citron, salt og peber, og server til."
+   ]
+  },
+  {
+   "d": "Lørdag",
+   "k": "Lør",
+   "n": "Ovnbagt fisk med hokkaido, gulerødder og rødbeder",
+   "t": 45,
+   "kc": 577,
+   "p": 62,
+   "f": 7,
+   "c": 65,
+   "i": [
+    [
+     "1,2 kg fiskefileter (3 poser frost)",
+     "lidldk",
+     [
+      18,
+      "pr. 400 g"
+     ]
+    ],
+    [
+     "700 g hokkaido",
+     "edeka",
+     [
+      0.99,
+      "pr. kg"
+     ]
+    ],
+    [
+     "400 g gulerødder",
+     "edeka",
+     [
+      0.99,
+      "pr. kg"
+     ]
+    ],
+    [
+     "500 g rødbeder",
+     "lidldk",
+     [
+      10,
+      "pr. kg"
+     ]
+    ],
+    [
+     "1,2 kg kartofler",
+     "dk365",
+     [
+      10,
+      "pr. 2 kg"
+     ]
+    ],
+    [
+     "400 g skyr",
+     "superb",
+     [
+      20,
+      "pr. kg"
+     ]
+    ],
+    [
+     "Citron",
+     "lidlde",
+     [
+      1.49,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "Dild og 2 spsk olivenolie"
+    ]
+   ],
+   "s": [
+    "Skær hokkaido, gulerødder, rødbeder og kartofler i tern og bag dem med olien i 30 minutter ved 220 grader.",
+    "Læg de optøede fiskefileter oven på grøntsagerne og bag 12 til 15 minutter mere.",
+    "Rør skyr med citron, dild, salt og peber."
+   ]
+  },
+  {
+   "d": "Søndag",
+   "k": "Søn",
+   "n": "Kyllingechili med bønner og ris",
+   "t": 30,
+   "kc": 596,
+   "p": 56,
+   "f": 19,
+   "c": 47,
+   "i": [
+    [
+     "1 kg hakket kyllingekød 7-10 %",
+     "nettodk",
+     [
+      39,
+      "pr. kg"
+     ]
+    ],
+    [
+     "400 g peberfrugt",
+     "nettode",
+     [
+      1.89,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "300 g squash (1 stk)",
+     "lidldk",
+     [
+      5,
+      "pr. stk"
+     ]
+    ],
+    [
+     "200 g løg",
+     "rema",
+     [
+      10,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "300 g skyr",
+     "superb",
+     [
+      20,
+      "pr. kg"
+     ]
+    ],
+    [
+     "2 dåser kidneybønner (400 g drænet)"
+    ],
+    [
+     "2 dåser hakkede tomater"
+    ],
+    [
+     "30 g tacokrydderi"
+    ],
+    [
+     "100 g ris"
+    ]
+   ],
+   "s": [
+    "Sæt risene over.",
+    "Brun kødet med løg og krydderi.",
+    "Tilsæt peberfrugt, squash, tomater og bønner, og lad det simre 15 minutter.",
+    "Server med ris og en klat skyr."
+   ]
+  },
+  {
+   "d": "Mandag",
+   "k": "Man",
+   "n": "Pasta med oksekødssauce, squash og tomat",
+   "t": 25,
+   "kc": 598,
+   "p": 59,
+   "f": 12,
+   "c": 61,
+   "i": [
+    [
+     "1,05 kg hakket oksekød 4-7 % (3 bakker, frys ned)",
+     "nettodk",
+     [
+      35,
+      "pr. 350 g"
+     ]
+    ],
+    [
+     "300 g pasta",
+     "edeka",
+     [
+      0.88,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "600 g squash (2 stk)",
+     "lidldk",
+     [
+      5,
+      "pr. stk"
+     ]
+    ],
+    [
+     "500 g mini blommetomater",
+     "edeka",
+     [
+      1.49,
+      "pr. 500 g"
+     ]
+    ],
+    [
+     "200 g gulerødder",
+     "edeka",
+     [
+      0.99,
+      "pr. kg"
+     ]
+    ],
+    [
+     "150 g løg",
+     "rema",
+     [
+      10,
+      "pr. 750 g"
+     ]
+    ],
+    [
+     "3 fed hvidløg",
+     "nettode",
+     [
+      1.29,
+      "pr. 150 g"
+     ]
+    ],
+    [
+     "2 dåser hakkede tomater"
+    ],
+    [
+     "20 g parmesan og tørret oregano"
+    ]
+   ],
+   "s": [
+    "Tø kødet op i køleskabet dagen før.",
+    "Kog pastaen.",
+    "Brun kødet med løg, hvidløg og revne gulerødder.",
+    "Tilsæt squash i tern, hakkede tomater og halverede blommetomater, og lad det simre 12 minutter med oregano, salt og peber.",
+    "Server med pasta og lidt revet parmesan."
+   ]
+  }
+ ],
+ "T": [
+  {
+   "h": "Tur 1 i Tinglev",
+   "x": "Begge butikker ligger på Centerpladsen. 365discount først, da tilbuddene slutter onsdag.",
+   "s": [
+    [
+     "superb",
+     [
+      [
+       "Cheasy skyr, 1 kg",
+       "2 stk til onsdag, fredag, lørdag og søndag (20 kr. pr. stk)",
+       40
+      ]
+     ]
+    ],
+    [
+     "dk365",
+     [
+      [
+       "Coop kartofler fra Storøhage, 2 kg",
+       "3 poser til onsdag, fredag og lørdag",
+       30
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "h": "Tur 2 over grænsen til Handewitt",
+   "x": "Netto i Padborg og REMA 1000 i Kruså ligger på vejen. I Handewitt ligger Lidl og EDEKA Jürgensen ved Wiesharder Markt, og Netto på Raiffeisenstraße.",
+   "s": [
+    [
+     "nettodk",
+     [
+      [
+       "Hakket kyllingekød 7-10 %, 1 kg",
+       "1 pakke til søndag (vælg hakket, ikke hel kylling)",
+       39
+      ],
+      [
+       "Netto hakket oksekød 4-7 %, 350 g",
+       "3 bakker til mandag, frys ned (vælg oksekød, ikke grisekød)",
+       105
+      ]
+     ]
+    ],
+    [
+     "rema",
+     [
+      [
+       "Gram Slot økologiske løg, 750 g",
+       "1 pose til tirsdag, onsdag, søndag og mandag",
+       10
+      ]
+     ]
+    ],
+    [
+     "lidlde",
+     [
+      [
+       "Metzgerfrisch Frische Puten-Minifilet, 800 g",
+       "1 bakke til fredag",
+       null,
+       7.99
+      ],
+      [
+       "Brokkoli, 500 g",
+       "3 stk til tirsdag, onsdag og torsdag (1,11 EUR pr. stk)",
+       null,
+       3.33
+      ],
+      [
+       "Zitronen, 750 g",
+       "1 net til hele ugen",
+       null,
+       1.49
+      ]
+     ]
+    ],
+    [
+     "nettode",
+     [
+      [
+       "Hähnchen-Oberkeulensteaks, 400 g, uden skind og ben",
+       "3 bakker til tirsdag (2,99 EUR pr. bakke)",
+       null,
+       8.97
+      ],
+      [
+       "Paprika-Mix, 500 g",
+       "3 poser til onsdag, torsdag og søndag (1,89 EUR pr. pose)",
+       null,
+       5.67
+      ],
+      [
+       "Champignon braun, 400 g",
+       "1 bakke til torsdag",
+       null,
+       1.79
+      ],
+      [
+       "Rispentomaten, 1 kg",
+       "1 pose til fredag",
+       null,
+       2.22
+      ],
+      [
+       "Knoblauch, 150 g",
+       "1 net til tirsdag, torsdag og mandag",
+       null,
+       1.29
+      ]
+     ]
+    ],
+    [
+     "edeka",
+     [
+      [
+       "Gutfleisch Tafelspitz, 1,79 EUR pr. 100 g",
+       "1 kg ved køddisken til torsdag, bed om strimler",
+       null,
+       17.9
+      ],
+      [
+       "Puten Geschnetzeltes, 400 g, naturel",
+       "2 bakker til onsdag (3,99 EUR pr. bakke)",
+       null,
+       7.98
+      ],
+      [
+       "Iglo Spinat (frost), 500 til 750 g",
+       "1 pose til tirsdag",
+       null,
+       1.99
+      ],
+      [
+       "EDEKA Regional Speisemöhren, 1 kg",
+       "1 pose til onsdag, lørdag og mandag",
+       null,
+       0.99
+      ],
+      [
+       "Speisekürbis Hokkaido, pr. kg",
+       "Ca. 700 g til lørdag",
+       null,
+       0.99
+      ],
+      [
+       "EDEKA Regional Rosenkohl, 500 g",
+       "1 pose til fredag",
+       null,
+       1.19
+      ],
+      [
+       "GUT&GÜNSTIG Mini Pflaumentomaten, 500 g",
+       "1 bakke til mandag",
+       null,
+       1.49
+      ],
+      [
+       "EDEKA Herzstücke Kokosnuss-Milch, 400 g",
+       "1 dåse til tirsdag",
+       null,
+       1.49
+      ],
+      [
+       "EDEKA Herzstücke Pasta, 500 g",
+       "1 pose til mandag",
+       null,
+       0.88
+      ],
+      [
+       "GUT&GÜNSTIG H-Milch 1,5 %, 1 l",
+       "1 karton til onsdag",
+       null,
+       0.85
+      ],
+      [
+       "Lauchzwiebeln (forårsløg), bundt",
+       "1 bundt til torsdag",
+       null,
+       0.77
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "h": "Tur 3 til Lidl i Aabenraa",
+   "x": "Fisk, squash og rødbeder var billigst her. Squash skal bruges tirsdag, så tag turen inden.",
+   "s": [
+    [
+     "lidldk",
+     [
+      [
+       "RAHBEK fiskefileter frost, 400 g",
+       "3 poser til lørdag (højst 3 pr. kunde)",
+       54
+      ],
+      [
+       "Squash",
+       "5 stk til tirsdag, søndag og mandag",
+       25
+      ],
+      [
+       "Økologiske danske rødbeder, 1 kg",
+       "1 pose til lørdag",
+       10
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "B": [
+  "300 g jasminris",
+  "300 g ægnudler",
+  "Rød karrypasta",
+  "Bouillon",
+  "Sojasauce",
+  "Frisk ingefær",
+  "2 dåser kidneybønner",
+  "4 dåser hakkede tomater",
+  "Tacokrydderi",
+  "Hvedemel",
+  "Paprikapulver og tørret oregano",
+  "Frisk dild",
+  "20 g parmesan",
+  "Olivenolie og rapsolie"
+ ],
+ "variant": "alle"
+}

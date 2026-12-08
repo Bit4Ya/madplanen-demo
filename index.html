@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f5a34">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Madplan demo">
+<title>Madplanen (demo)</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar0 pad"><div class="wrap">
+ <h1 id="titel">Madplanen</h1>
+ <label class="pick"><span class="sr">Vælg madplan</span><select id="planvalg"></select></label>
+</div></header>
+
+<main>
+<p class="msg pad" id="msg" hidden></p>
+<p class="demo pad"><b>Demo.</b> En eksempeluge fra december 2026. I min egen version er madplanerne låst med kode og Face ID, en ny uge kommer automatisk hver søndag, og favoritter gemmes krypteret online.</p>
+
+<section data-view="oversigt">
+ <div class="head pad"><div class="wrap">
+  <p class="periode" id="periode"></p>
+  <p class="lede" id="lede">Henter madplanen …</p>
+  <div class="figs" id="figs"></div>
+  <div class="week" id="week" aria-label="Kcal pr. portion for hver aften"></div>
+  <div class="key"><span><i style="background:#5fbf7f"></i>Protein</span><span><i style="background:var(--grain)"></i>Kulhydrat</span><span><i style="background:var(--car)"></i>Fedt</span><span>Stiplet felt er målet på 550 til 600 kcal</span></div>
+ </div></div>
+ <div class="sec pad" id="butikker"><div class="wrap">
+  <h2>Butikker</h2>
+  <p class="sub">Vælg hvor du vil handle. Madplanen, opskrifterne og indkøbslisten skifter med dit valg.</p>
+  <div class="valg" id="butikvalg" role="group" aria-label="Vælg butikker">
+   <button type="button" data-butik="alle" aria-pressed="true"><b>Alle butikker</b><span>SuperBrugsen og 365discount i Tinglev, Netto i Padborg, REMA 1000 i Kruså, Lidl i Aabenraa og Lidl, Netto og EDEKA i Handewitt</span></button>
+   <button type="button" data-butik="de" aria-pressed="false"><b>Kun Tyskland</b><span>Lidl, Netto og EDEKA i Handewitt</span></button>
+  </div>
+  <p class="sub" id="butiknote" style="margin:10px 0 0"></p>
+ </div></div>
+ <div class="sec pad" style="padding-top:0"><div class="wrap">
+  <h2>Retterne</h2>
+  <p class="sub">Tryk på en dag for at se opskriften.</p>
+  <div class="rows" id="dishes"></div>
+ </div></div>
+ <div class="sec pad" style="padding-top:0"><div class="wrap">
+  <h2>Indkøb</h2>
+  <p class="sub" id="indkobnote"></p>
+  <div class="rows" id="tripsum"></div>
+ </div></div>
+ <div class="sec pad notes"><div class="wrap" id="noter"></div></div>
+</section>
+
+<section data-view="indkob" hidden>
+ <div class="sec pad"><div class="wrap">
+  <h2>Indkøbslister</h2>
+  <p class="sub" id="indkobsub">Delt op i ture med butikkens adresse. Dine afkrydsninger gemmes på telefonen.</p>
+  <div class="prog"><div><span id="progt"></span><span id="progk"></span></div><div class="meter"><i id="progm"></i></div></div>
+  <div class="trips" id="trips"></div>
+  <div class="total" id="total"></div>
+  <div id="basisbox">
+   <h3 class="h3">Basisvarer til normalpris</h3>
+   <p class="sub" style="margin-bottom:10px">Brug det, I har i skabet, eller køb dem, hvor det passer.</p>
+   <ul class="basis" id="basis"></ul>
+  </div>
+  <button class="btn" id="reset" type="button" style="margin-top:14px">Fjern alle afkrydsninger</button>
+ </div></div>
+</section>
+
+<section data-view="tilberedning" hidden>
+ <div class="sec pad"><div class="wrap">
+  <div class="days" id="days" role="group" aria-label="Vælg dag"></div>
+  <div id="recipe"></div>
+  <div class="pn"><button class="btn" id="prev" type="button">Forrige dag</button><button class="btn" id="next" type="button">Næste dag</button></div>
+ </div></div>
+</section>
+
+<section data-view="favoritter" hidden>
+ <div class="sec pad"><div class="wrap">
+  <h2>Favoritter</h2>
+  <p class="sub">Tryk på hjertet ved en opskrift for at gemme den her. Favoritterne bruges, når du laver dine egne madplaner.</p>
+  <div class="rows" id="favliste"></div>
+ </div></div>
+ <div class="sec pad" style="padding-top:0"><div class="wrap">
+  <h2>Mine madplaner</h2>
+  <p class="sub">Sæt dine egne uger sammen af favoritter og ugens retter. Appen laver selv indkøbslisten.</p>
+  <div class="rows" id="egneliste"></div>
+  <div class="btns"><button class="btn pri" id="nyplan" type="button">Ny madplan</button><button class="btn" id="nyfrauge" type="button">Ny madplan ud fra den viste uge</button></div>
+  <form id="editor" class="editor" hidden>
+   <h3 class="h3" id="edtitel">Ny madplan</h3>
+   <label class="fld">Navn<input id="ednavn" type="text" required maxlength="60" autocomplete="off"></label>
+   <div id="eddage"></div>
+   <div class="btns"><button class="btn pri" type="submit">Gem madplan</button><button class="btn" id="edannuller" type="button">Annuller</button></div>
+  </form>
+ </div></div>
+ </section>
+</main>
+
+<nav class="tabs" aria-label="Faneblade"><div class="wrap">
+ <a href="#oversigt" data-tab="oversigt"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Oversigt</a>
+ <a href="#indkob" data-tab="indkob"><svg viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.6l2-8H7"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>Indkøb</a>
+ <a href="#tilberedning" data-tab="tilberedning"><svg viewBox="0 0 24 24"><path d="M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M2.5 11h19"/><path d="M9 4c0 1.5 1 1.5 1 3M13.5 4c0 1.5 1 1.5 1 3"/></svg>Tilberedning</a>
+ <a href="#favoritter" data-tab="favoritter"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg>Favoritter</a>
+</div></nav>
+<script src="app.js"></script>
+</body>
+</html>
